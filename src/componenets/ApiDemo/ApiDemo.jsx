@@ -18,11 +18,9 @@ const ApiDemo = () => {
     <div className={styles.wrapper}>
       <Header />
       <main className={styles.main}>
-        <h1 className={styles.title}>Демонстрация HTTP (React Query + хуки)</h1>
 
         <section className={styles.controls}>
           <div>
-            <strong>Режим обновления:</strong>
             <label className={styles.radioLabel}>
               <input
                 type="radio"
