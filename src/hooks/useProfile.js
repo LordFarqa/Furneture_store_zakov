@@ -1,0 +1,11 @@
+import { useState } from 'react';
+
+export const useProfile = () => {
+  const [profile] = useState({
+    id: 1,
+    name: 'Иван Иванов',
+    email: 'ivan@example.com',
+  });
+
+  return { profile };
+};

@@ -1,0 +1,63 @@
+/* Sorter.module.css */
+.sorterWrapper {
+    grid-column: 3 / 6;
+    width: 100%;
+    margin: 0 auto;
+  }
+  
+  .sortLogo {
+    color: rgb(255, 255, 255);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 51px;
+    letter-spacing: 5px;
+    text-align: center;
+    padding-top: 60px;
+  }
+  
+  .buttonsWrapper {
+    padding-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  
+  .buttonSort {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    height: 52px;
+    width: 100%;
+    max-width: 300px;
+    border-radius: 25px;
+    background-color: #4c535d;
+    color: white;
+    border: none;
+    margin: 0 auto;
+  }
+  
+  .buttonSort:hover {
+    transition: 0.6s;
+    background-color: #ffffff;
+    color: black;
+  }
+  
+  /* Mobile styles */
+  @media (max-width: 768px) {
+    .sorterWrapper {
+      grid-column: 1;
+      width: 100%;
+    }
+    
+    .sortLogo {
+      font-size: 24px;
+      padding-top: 30px;
+    }
+    
+    .buttonSort {
+      width: 100%;
+      height: 40px;
+      font-size: 16px;
+    }
+  }

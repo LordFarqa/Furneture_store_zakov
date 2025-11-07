@@ -1,0 +1,164 @@
+.cartItem {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    background-color: #678e9d;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.itemImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.itemContent {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.itemName {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.itemActions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.likeIcon, .deleteIcon {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.likeIcon:hover, .deleteIcon:hover {
+    transform: scale(1.1);
+}
+
+.itemDate {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.itemPrice {
+    color: #2f3034;
+    font-size: 36px;
+    font-weight: 800;
+    margin: 30px 0;
+}
+
+.itemCounter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    width: 150px;
+    background-color: transparent;
+    height: 50px;
+}
+
+.counterBtn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.counterBtn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.counterInput {
+    width: 50px;
+    text-align: center;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    -moz-appearance: textfield;
+}
+
+.counterInput::-webkit-outer-spin-button,
+.counterInput::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .cartItem {
+        grid-template-columns: 1fr 2fr;
+    }
+    
+    .itemContent {
+        padding: 20px;
+    }
+    
+    .itemName {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cartItem {
+        grid-template-columns: 1fr;
+    }
+    
+    .itemImage {
+        height: 300px;
+    }
+    
+    .itemName {
+        font-size: 24px;
+    }
+    
+    .itemPrice {
+        font-size: 28px;
+    }
+    
+    .itemCounter {
+        width: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .itemName {
+        font-size: 20px;
+    }
+    
+    .itemPrice {
+        font-size: 24px;
+    }
+    
+    .itemCounter {
+        width: 100px;
+        height: 40px;
+    }
+    
+    .counterBtn {
+        font-size: 16px;
+    }
+    
+    .counterInput {
+        font-size: 16px;
+    }
+}

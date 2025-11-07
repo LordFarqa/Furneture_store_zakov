@@ -1,0 +1,254 @@
+/* ProductDetails.module.css */
+.moreInformationWrapper {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px; /* Увеличил расстояние между картинкой и информацией */
+    margin-top: 5%;
+    padding: 0 5%; /* Добавил отступы по бокам для всего блока */
+    max-width: 1400px; /* Ограничил максимальную ширину */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.moreInformationImg {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    width: 100%;
+    max-width: 600px; /* Ограничил максимальную ширину изображения */
+    height: auto;
+    object-fit: contain;
+    padding-left: 20px; /* Добавил отступ слева для картинки */
+    justify-self: center; /* Центрируем картинку по горизонтали */
+}
+
+.productDetailsPriceAndFavoritesWrapper {
+    display: grid;
+    grid-column-start: 2;
+    grid-column-end: 2;
+    padding-right: 20px; /* Добавил отступ справа для информации */
+}
+
+.priceFavorWrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    height: auto;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.priceFavorWrapper::before,
+.priceFavorWrapper::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: white;
+}
+
+.priceFavorWrapper::before {
+    top: 0;
+}
+
+.priceFavorWrapper::after {
+    bottom: 0;
+}
+
+.tovarMoreInformationPrice {
+    color: rgb(255, 255, 255);
+    margin-top: 15%;
+    font-size: 20px;
+    font-weight: 200;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.tovarMoreInformationFavor {
+    margin-top: 10%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.tovarMoreInformationFavor:hover {
+    transform: scale(1.1);
+}
+
+.counterWrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    height: auto;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.quantityCounter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    width: 150px;
+    margin: 20px auto;
+    background-color: transparent;
+    height: 50px;
+}
+
+.counterBtn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.counterBtn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.counterInput {
+    width: 50px;
+    text-align: center;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    -moz-appearance: textfield;
+}
+
+.counterInput::-webkit-outer-spin-button,
+.counterInput::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.byeButton {
+    width: 80%;
+    border-radius: 25px;
+    background-color: #4c535d; 
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 24px;
+    letter-spacing: 0px;
+    height: 50px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.byeButton:hover {
+    background-color: #ffffff;
+    color: black;
+}
+
+.characteristics {
+    color: rgb(255, 255, 255);
+    font-size: 19px;
+    font-weight: 300;
+    text-align: left;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+/* Адаптивные стили */
+@media (max-width: 1024px) {
+    .moreInformationWrapper {
+        gap: 30px;
+        padding: 0 3%;
+    }
+    
+    .tovarMoreInformationPrice {
+        font-size: 18px;
+    }
+    
+    .byeButton {
+        font-size: 18px;
+    }
+    
+    .characteristics {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 768px) {
+    .moreInformationWrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 5%;
+    }
+    
+    .moreInformationImg {
+        grid-column: 1 / -1;
+        padding-left: 0;
+        max-width: 100%;
+    }
+    
+    .productDetailsPriceAndFavoritesWrapper {
+        grid-column: 1 / -1;
+        padding-right: 0;
+    }
+    
+    .counterWrapper {
+        grid-template-columns: 1fr;
+    }
+    
+    .byeButton {
+        width: 100%;
+        max-width: 300px;
+        margin: 10px auto;
+    }
+    
+    .quantityCounter {
+        margin: 10px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .moreInformationWrapper {
+        padding: 0 10px;
+    }
+    
+    .tovarMoreInformationPrice {
+        font-size: 16px;
+        margin-top: 10%;
+    }
+    
+    .byeButton {
+        font-size: 16px;
+        height: 45px;
+    }
+    
+    .quantityCounter {
+        width: 120px;
+        height: 40px;
+    }
+    
+    .counterBtn {
+        font-size: 16px;
+        width: 25px;
+        height: 25px;
+    }
+    
+    .counterInput {
+        font-size: 16px;
+        width: 40px;
+    }
+    
+    .characteristics {
+        font-size: 15px;
+    }
+}

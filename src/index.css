@@ -1,0 +1,19 @@
+/* Add this to your index.css or a global CSS file */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR&display=swap');
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans KR", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.img {
+  vertical-align: middle;
+}
+
+.ibm-plex-sans-kr-regular { 
+    font-family: "IBM Plex Sans KR", sans-serif; 
+    font-weight: 400; 
+    font-style: normal; 
+}

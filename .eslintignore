@@ -1,0 +1,12 @@
+"eslintConfig": {
+  "rules": {
+    "no-undef": "off",
+    "no-unused-expressions": "off"
+  },
+  "globals": {
+    "jQuery": "readonly",
+    "$": "readonly",
+    "define": "readonly",
+    "globalThis": "readonly"
+  }
+}

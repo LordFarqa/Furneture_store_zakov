@@ -1,0 +1,177 @@
+/* ProductTabs.module.css */
+.characteristicsWrapper {
+    grid-column: 1 / -1; /* Занимаем всю доступную ширину */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрируем содержимое */
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 70px;
+    width: 100%;
+    max-width: 1200px; /* Ограничиваем максимальную ширину */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.informationButtonsWrapper {
+    display: flex;
+    justify-content: center; /* Центрируем кнопки */
+    gap: 20px;
+    width: 100%;
+    max-width: 600px; /* Ограничиваем ширину кнопок */
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.infoButton {
+    flex: 1; /* Равномерно распределяем пространство */
+    min-width: 200px; /* Минимальная ширина кнопки */
+    border-radius: 5px;
+    color: white;
+    background-color: #4c535d;
+    border: none;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 24px;
+    letter-spacing: 0px;
+    height: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0 15px;
+}
+
+.infoButton:hover {
+    background-color: #ffffff;
+    color: black;
+}
+
+.infoButton.active {
+    background-color: #ffffff;
+    color: black;
+}
+
+.specsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    max-width: 800px;
+}
+
+.specItem {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    position: relative;
+}
+
+.specItem::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: #AAA992;
+    border-radius: 3px 0 0 3px;
+}
+
+.specName {
+    font-weight: 500;
+}
+
+.specValue {
+    font-weight: 400;
+    text-align: right;
+}
+
+.descriptionText {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+    width: 100%;
+    max-width: 800px;
+}
+
+.descriptionText p {
+    margin-bottom: 15px;
+}
+
+.infoTab {
+    display: none;
+    width: 100%;
+}
+
+.infoTab.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .characteristicsWrapper {
+        padding: 15px;
+        margin-bottom: 40px;
+    }
+    
+    .informationButtonsWrapper {
+        flex-direction: column;
+        gap: 10px;
+        max-width: 100%;
+    }
+    
+    .infoButton {
+        width: 100%;
+        min-width: unset;
+        font-size: 18px;
+    }
+    
+    .specItem {
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px 15px;
+    }
+    
+    .specValue {
+        text-align: left;
+        padding-left: 15px;
+    }
+    
+    .descriptionText {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .characteristicsWrapper {
+        padding: 10px;
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .infoButton {
+        font-size: 16px;
+        height: 45px;
+    }
+    
+    .specItem {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+    
+    .descriptionText {
+        font-size: 14px;
+    }
+    
+    .specName, .specValue {
+        font-size: 14px;
+    }
+}

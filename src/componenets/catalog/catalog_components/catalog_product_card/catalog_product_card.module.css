@@ -1,0 +1,101 @@
+/* ProductCard.module.css */
+.tovarCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    height: 543px;
+    background-color: #678e9d;
+    object-fit: cover;
+    justify-content: flex-start;
+    border-radius: 25px;
+    margin: 0 auto;
+  }
+  
+  .tovarImg {
+    max-width: 100%;
+    height: auto;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  .tovarTextLogo {
+    color: rgb(255, 255, 255);
+    padding-left: 5%;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 24px;
+    letter-spacing: 0px;
+    text-align: left;
+    padding-right: 5%;
+    width: 85%;
+    margin-top: 20%;
+  }
+  
+  .tovarPrice {
+    color: rgb(47, 48, 52);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 29px;
+    letter-spacing: 0px;
+    text-align: center;
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+  
+  .priceAndLoverWrapper {
+    margin-top: 15%;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+  
+  .serdechko {
+    max-width: 100%;
+    grid-column-start: 4;
+  }
+  
+  .byeButton {
+    width: 80%;
+    margin-top: 10%;
+    border-radius: 25px;
+    background: rgb(76, 83, 93);
+    background-color: #4c535d;
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 24px;
+    letter-spacing: 0px;
+    height: 50px;
+    margin-top: 10px;
+  }
+  
+  .byeButton:hover {
+    transition: 0.6s;
+    background-color: #ffffff;
+    color: black;
+  }
+  
+  /* Mobile styles */
+  @media (max-width: 500px) {
+    .tovarPrice {
+      font-size: 17px;
+    }
+    
+    .tovarTextLogo {
+      font-size: 14px;
+      margin-top: 10%;
+    }
+    
+    .byeButton {
+      font-size: 17px;
+    }
+  }
