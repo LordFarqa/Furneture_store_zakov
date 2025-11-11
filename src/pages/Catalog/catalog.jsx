@@ -1,15 +1,13 @@
 import React from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
-import { getProducts } from "../../utils/productsApi";
+import { getProducts } from "../../Utils/ProductsApi.js";
 
-import Header from "../Header/header.jsx";
-import Categories from "../catalog/catalog_components/categories/categories.jsx";
-import Sorter from "../catalog/catalog_components/sorter_wrapper/sorter_by.jsx";
-import ProductCard from "../catalog/catalog_components/catalog_product_card/catalog_product_card.jsx";
-import Footer from "../Footer/footer.jsx";
+import Categories from "../../components/Catalog/CatalogComponents/categories/categories.jsx";
+import Sorter from "../../components/Catalog/CatalogComponents/sorter_wrapper/sorter_by.jsx";
+import ProductCard from "../../components/Catalog/CatalogComponents/catalog_product_card/catalog_product_card.jsx";
 
-import "./catalog.css";
+import "/src/Pages/Catalog/Catalog.module.css";
 
 function CatalogPage() {
   const { data, isLoading } = useQuery({
@@ -19,8 +17,6 @@ function CatalogPage() {
 
   return (
     <div className="body">
-      <Header />
-
       <main className="main_style">
         <Categories />
         <Sorter />
@@ -39,8 +35,6 @@ function CatalogPage() {
           ))}
         </div>
       </main>
-
-      <Footer />
     </div>
   );
 }

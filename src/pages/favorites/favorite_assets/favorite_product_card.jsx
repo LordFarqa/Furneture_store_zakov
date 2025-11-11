@@ -1,11 +1,10 @@
-import React from 'react';
-import styles from '../../../componenets/Purchased_good/DateProductCard/purchased_date_tovar_card.module.css';
+import React from "react";
+import styles from "../../../components/Purchased_good/DateProductCard/purchased_date_tovar_card.module.css";
 
+import likeIconActive from "../../../assets/images/Лайк_aktiv.svg";
+import image from "../../../assets/images/Тестовая_мебель_1.jpg.png";
 
-import likeIconActive from '../../../assets/images/Лайк_aktiv.svg';
-import image from '../../../assets/images/Тестовая_мебель_1.jpg.png';
-
-const ProductCardLike= ({ title, price, orderDate }) => {
+const ProductCardLike = ({ title, price, orderDate }) => {
   return (
     <div className={styles.tovarCard}>
       <img src={image} alt={title} className={styles.tovarImg} />
@@ -18,6 +17,5 @@ const ProductCardLike= ({ title, price, orderDate }) => {
     </div>
   );
 };
-
 
 export default ProductCardLike;

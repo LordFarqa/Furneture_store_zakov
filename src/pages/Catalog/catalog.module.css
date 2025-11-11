@@ -1,47 +1,44 @@
-/* CatalogPage.module.css */
-.body{
-    margin: 0;
-    padding: 0;
-    background-color: #2f3034;
-    overflow-x: hidden;
-    font-family: "IBM Plex Sans KR", sans-serif;
+.body {
+  margin: 0;
+  padding: 0;
+  background-color: #2f3034;
+  overflow-x: hidden;
+  font-family: "IBM Plex Sans KR", sans-serif;
 }
-  
-.main_style{
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    grid-template-rows: auto;
-    justify-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding-bottom: 70px;
+
+.main_style {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: auto;
+  justify-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 70px;
 }
-  
-  .catalogWrapper{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    grid-column: 1 / -1;
-    width: 100%;
-    max-width: 1400px;
-    margin: 40px auto;
+
+.catalogWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 40px auto;
 }
-  
-  /* Mobile styles */
-  @media (max-width: 768px){
-    .main_style {
-      grid-template-columns: 1fr;
-      display: block;
-      padding: 0 15px;
-    }
-    
-    .catalogWrapper{
-      grid-template-columns: repeat(2, 1fr);
-    }
+@media (max-width: 768px) {
+  .main_style {
+    grid-template-columns: 1fr;
+    display: block;
+    padding: 0 15px;
+  }
+
+  .catalogWrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
-  
-  @media (min-width: 769px) and (max-width: 1024px) {
-    .catalogWrapper{
-      grid-template-columns: repeat(3, 1fr);
-    }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .catalogWrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }

@@ -1,9 +1,15 @@
-import { useQuery } from '@tanstack/react-query';
-import { getProducts, getProductById } from '../../src/utils/productsApi';
+import { useQuery } from "@tanstack/react-query";
+import { getProducts, getProductById } from "../Utils/ProductsApi";
 
 export const useProducts = () => {
-  const { data: products, isLoading, isError, error, refetch } = useQuery({
-    queryKey: ['products'],
+  const {
+    data: products,
+    isLoading,
+    isError,
+    error,
+    refetch,
+  } = useQuery({
+    queryKey: ["products"],
     queryFn: getProducts,
   });
 
