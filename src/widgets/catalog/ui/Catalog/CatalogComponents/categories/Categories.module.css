@@ -1,0 +1,39 @@
+/* Categories.module.css */
+.categoriesWrapper {
+  grid-column: 1 / span 2;
+  width: 100%;
+  padding: 0 10px;
+  margin-bottom: 30px;
+}
+
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.customSelect {
+  width: 100%;
+  font-size: 28px;
+  color: white;
+  background-color: #AAA992;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  padding: 10px 15px;
+  border: none;
+  font-family: "IBM Plex Sans KR", sans-serif;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .categoriesWrapper {
+    grid-column: 1;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+  
+  .customSelect {
+    font-size: 18px;
+    width: 100%;
+  }
+}

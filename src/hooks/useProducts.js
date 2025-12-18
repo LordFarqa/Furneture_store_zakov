@@ -1,15 +1,26 @@
-import { useQuery } from '@tanstack/react-query';
-import { getProducts, getProductById } from '../../src/utils/productsApi';
+// src/Utils/ProductsApi.js
 
-export const useProducts = () => {
-  const { data: products, isLoading, isError, error, refetch } = useQuery({
-    queryKey: ['products'],
-    queryFn: getProducts,
-  });
+export const getProducts = async () => {
+  const response = await fetch("/data/products.json");
+  const rawData = await response.json();
 
-  const getProduct = async (id) => {
-    return await getProductById(id);
-  };
+  // Нормализуем ID чтобы они были уникальными
+  const normalized = rawData.map((item, index) => ({
+    ...item,
+    id: item.id ?? index + 1,
+  }));
 
-  return { products, isLoading, isError, error, refetch, getProduct };
+  return normalized;
+};
+
+export const getProductById = async (id) => {
+  const response = await fetch("/data/products.json");
+  const rawData = await response.json();
+
+  const normalized = rawData.map((item, index) => ({
+    ...item,
+    id: item.id ?? index + 1,
+  }));
+
+  return normalized.find((p) => String(p.id) === String(id));
 };

@@ -1,0 +1,14 @@
+<svg width="26.950317" height="29.955078" viewBox="0 0 26.9503 29.9551" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip421_842">
+			<rect id="Лайк" width="26.950356" height="29.956041" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<g clip-path="url(#clip421_842)">
+		<path id="path" d="M7.6 4.13C3.99 4.13 1.07 7.39 1.07 11.41C1.07 18.69 8.78 25.31 12.93 26.85C17.08 25.31 24.79 18.69 24.79 11.41C24.79 7.39 21.87 4.13 18.27 4.13C16.06 4.13 14.11 5.35 12.93 7.22C11.75 5.35 9.8 4.13 7.6 4.13Z" fill="#FFFFFF" fill-opacity="1.000000" fill-rule="nonzero"/>
+		<path id="path" d="M1.07 11.41C1.07 18.69 8.78 25.31 12.93 26.85C17.08 25.31 24.79 18.69 24.79 11.41C24.79 7.39 21.87 4.13 18.27 4.13C16.06 4.13 14.11 5.35 12.93 7.22C11.75 5.35 9.8 4.13 7.6 4.13C3.99 4.13 1.07 7.39 1.07 11.41Z" stroke="#FFFFFF" stroke-opacity="1.000000" stroke-width="1.500000" stroke-linejoin="round"/>
+	</g>
+</svg>

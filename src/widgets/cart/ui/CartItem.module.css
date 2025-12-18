@@ -1,0 +1,135 @@
+.cartItem {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: #3a3b40;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  gap: 20px;
+}
+
+.imageWrapper {
+  flex: 0 0 120px;
+}
+
+.productImage {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.infoWrapper {
+  flex: 2;
+  min-width: 200px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 16px;
+  color: #ff6b00;
+  font-weight: 600;
+}
+
+.quantityWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quantityButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 2px solid #4c535d;
+  background: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.quantityButton:hover:not(:disabled) {
+  background-color: #4c535d;
+}
+
+.quantityButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quantityInput {
+  width: 60px;
+  height: 36px;
+  text-align: center;
+  background-color: #2f3034;
+  border: 2px solid #4c535d;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.quantityInput::-webkit-inner-spin-button,
+.quantityInput::-webkit-outer-spin-button {
+  opacity: 1;
+  height: 30px;
+}
+
+.totalWrapper {
+  flex: 1;
+  text-align: right;
+  min-width: 150px;
+}
+
+.totalPrice {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff6b00;
+  margin-bottom: 12px;
+}
+
+.removeButton {
+  padding: 8px 16px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.removeButton:hover {
+  background-color: #c0392b;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .cartItem {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .imageWrapper {
+    flex: 0 0 auto;
+  }
+  
+  .infoWrapper {
+    text-align: center;
+  }
+  
+  .totalWrapper {
+    text-align: center;
+  }
+}

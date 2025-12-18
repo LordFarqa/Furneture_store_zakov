@@ -1,0 +1,105 @@
+.tovarCard {
+  background-color: #3a3b40;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  height: 90%;
+  transition: transform 0.3s ease;
+  position: relative;
+
+}
+
+.tovarCard:hover {
+  transform: translateY(-5px);
+}
+
+.productImageWrapper {
+  position: relative;
+}
+
+.tovarImg {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.cartBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff6b00;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tovarTextLogo {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  flex: 1;
+  color: white;
+}
+
+.priceAndLoverWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.tovarPrice {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff6b00;
+}
+
+.favoriteWrapper {
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favoriteWrapper:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.serdechko {
+  width: 24px;
+  height: 24px;
+}
+
+.byeButton {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+}
+
+.byeButton:hover {
+  background-color: #ff8533;
+  transform: scale(1.02);
+}
+
+.byeButton.inCart {
+  background-color: #2ecc71;
+}
+
+.byeButton.inCart:hover {
+  background-color: #27ae60;
+}

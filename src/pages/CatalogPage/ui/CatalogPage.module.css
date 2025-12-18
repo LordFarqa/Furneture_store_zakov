@@ -1,0 +1,58 @@
+.body {
+  margin: 0;
+  padding: 0;
+  background-color: #2f3034;
+  overflow-x: hidden;
+  font-family: "IBM Plex Sans KR", sans-serif;
+}
+
+.mainstyle {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: auto;
+  justify-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 70px;
+}
+
+.loading {
+  grid-column: 1 / -1;
+  color: white;
+  text-align: center;
+}
+
+.catalogWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 40px auto;
+}
+
+.cardLink {
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .mainstyle {
+    grid-template-columns: 1fr;
+    display: block;
+    padding: 0 15px;
+  }
+
+  .catalogWrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .catalogWrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

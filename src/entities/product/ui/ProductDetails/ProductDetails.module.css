@@ -1,0 +1,148 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "IBM Plex Sans KR", sans-serif;
+  color: white;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: #aaa992;
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+.backButton:hover {
+  color: white;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  background: #3a3b40;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.imageBlock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 600;
+  color: #f8f8f8;
+}
+
+.likeIcon {
+  width: 32px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.likeIcon:hover {
+  transform: scale(1.2);
+}
+
+.buyRow {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #2d2e31;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 20px;
+  user-select: none;
+}
+
+.counter button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.counter button:hover {
+  color: #aaa992;
+}
+
+.buyButton {
+  background: #aaa992;
+  color: black;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.buyButton:hover {
+  background: white;
+  transform: scale(1.03);
+}
+
+.description {
+  margin-top: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+  background: rgba(255,255,255,0.05);
+  padding: 14px;
+  border-radius: 6px;
+  border-left: 3px solid #aaa992;
+}
+
+
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .priceRow {
+    justify-content: center;
+  }
+
+  .buyRow {
+    justify-content: center;
+  }
+}

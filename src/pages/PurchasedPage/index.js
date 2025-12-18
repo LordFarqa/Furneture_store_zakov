@@ -1,0 +1,1 @@
+export { default as PurchasedPage } from "./ui/PurchasedPage.jsx";

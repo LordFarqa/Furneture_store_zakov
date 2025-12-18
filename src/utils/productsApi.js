@@ -1,13 +1,13 @@
+const BASE_URL = "https://fakestoreapi.com";
 
-export const getProducts = async () => {
-  const res = await fetch("https://fakestoreapi.com/products");
-  if (!res.ok) throw new Error("Ошибка загрузки товаров");
+export async function getProducts() {
+  const res = await fetch(`${BASE_URL}/products`);
+  if (!res.ok) throw new Error("Failed to load products");
   return res.json();
-};
+}
 
-
-export const getProductById = async (id) => {
-  const res = await fetch(`https://fakestoreapi.com/products/${id}`);
-  if (!res.ok) throw new Error("Ошибка загрузки товара");
+export async function getProductById(id) {
+  const res = await fetch(`${BASE_URL}/products/${id}`);
+  if (!res.ok) throw new Error("Failed to load product");
   return res.json();
-};
+}
