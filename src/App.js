@@ -1,17 +1,18 @@
-import './App.css';
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import "./App.css";
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-import CartPage from './pages/CartPage/CartPage.jsx';
-import CatalogMain from './componenets/catalog/catalog.jsx';
-import PurchasedProducts from './pages/purchased_goods/PurchasedGoods.jsx';
-import Home from './pages/Home/home';
-import TovarInformationCard from './pages/Tovar_Information/tovar_information.jsx';
-import FavoriteProducts from './pages/favorites/FavoritesGoods.jsx';
-import ApiDemo from './componenets/ApiDemo/ApiDemo.jsx';
-
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
+import CartPage from "./Pages/CartPage/CartPage.jsx";
+import CatalogMain from "./components/Catalog/Catalog.jsx";
+import PurchasedProducts from "./Pages/PurchasedGoods/PurchasedGoods.jsx";
+import Home from "./Pages/Home/Home.jsx";
+import TovarInformationCard from "./Pages/TovarInformation/TovarInformation.jsx";
+import FavoriteProducts from "./Pages/Favorites/FavoritesGoods.jsx";
+import ApiDemo from "./components/ApiDemo/ApiDemo.jsx";
+import Header from "./components/Header/Header.jsx";
+import Footer from "./components/Footer/Footer.jsx";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -22,15 +23,14 @@ const queryClient = new QueryClient({
   },
 });
 
-
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <Router>
         <div className="app-root">
+          <Header />
           <Routes>
             <Route path="/product/:id" element={<TovarInformationCard />} />
-
             <Route path="/" element={<Home />} />
             <Route path="/catalog" element={<CatalogMain />} />
             <Route path="/purchased" element={<PurchasedProducts />} />
@@ -38,9 +38,9 @@ function App() {
             <Route path="/cart" element={<CartPage />} />
             <Route path="/api-demo" element={<ApiDemo />} />
           </Routes>
+          <Footer />
         </div>
       </Router>
-
       <ReactQueryDevtools />
     </QueryClientProvider>
   );

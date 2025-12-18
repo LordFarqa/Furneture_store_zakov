@@ -1,0 +1,262 @@
+.main_html {
+  font-family: "Inter", sans-serif;
+  background-color: #2f3034;
+  color: white;
+}
+.main_carousel {
+  width: 100%;
+  margin: 0 auto;
+}
+.main_product_card {
+  display: flex;
+  flex-direction: column;
+  background: #678e9d;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  margin: 15px;
+  height: 100%;
+}
+
+.main_product_card:hover {
+  transform: translateY(-5px);
+}
+
+.main_product_image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.main_product_info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.main_product_title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: white;
+  line-height: 1.3;
+}
+
+.main_product_price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2f3034;
+  margin: 10px 0;
+}
+
+.main_product_actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.main_buy_button {
+  background-color: #4c535d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 16px;
+}
+
+.main_buy_button:hover {
+  background-color: #2f3034;
+}
+
+.main_wishlist_button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* Стили для секций лидеров продаж и новинок */
+.main_section_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0 20px;
+  padding: 0 5%;
+}
+
+.main_section_title {
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+}
+
+.main_section_controls {
+  display: flex;
+  gap: 15px;
+}
+
+.main_section_control {
+  background: none;
+  border: 2px solid #4c535d;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.main_section_control:hover {
+  background-color: #4c535d;
+}
+
+.main_section_control svg path {
+  stroke: white;
+}
+
+/* Стили для слайдеров */
+.main_slider {
+  position: relative;
+  width: 90%;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.main_slider .slick-list {
+  padding: 20px 0;
+  margin: 0 -15px;
+}
+
+.main_slider .slick-track {
+  display: flex;
+  align-items: stretch;
+}
+
+.main_slider .slick-slide {
+  height: auto;
+}
+
+/* Кастомные точки для слайдера */
+.main_slider_dots {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+
+.main_slider_dots li {
+  margin: 0 5px;
+}
+
+.main_slider_dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border-radius: 50%;
+  background: #4c535d;
+  border: none;
+  text-indent: -9999px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.main_slider_dots .main_slick_active button {
+  background: white;
+  transform: scale(1.2);
+}
+
+/* Адаптивные стили */
+@media (max-width: 1200px) {
+  .main_product_title {
+    font-size: 16px;
+  }
+
+  .main_product_price {
+    font-size: 1.4rem;
+  }
+
+  .main_buy_button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 992px) {
+  .main_section_title {
+    font-size: 28px;
+  }
+
+  .main_product_image {
+    height: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main_section_header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 30px 0 15px;
+  }
+
+  .main_section_controls {
+    align-self: flex-end;
+  }
+
+  .main_product_card {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .main_slider {
+    width: 95%;
+    padding: 0 10px;
+  }
+
+  .main_slider .slick-list {
+    padding: 15px 0;
+    margin: 0 -10px;
+  }
+
+  .main_slider .slick-slide {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .main_section_title {
+    font-size: 24px;
+  }
+
+  .main_product_image {
+    height: 160px;
+  }
+
+  .main_product_title {
+    font-size: 15px;
+  }
+
+  .main_product_price {
+    font-size: 1.2rem;
+  }
+
+  .main_buy_button {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .main_section_control {
+    width: 36px;
+    height: 36px;
+  }
+}
